@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "530350149683",
+    "project_id": "freidea-pos-mobile",
+    "storage_bucket": "freidea-pos-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530350149683:android:59504ff07443081a815346",
+        "android_client_info": {
+          "package_name": "com.example.freideapos_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8e4u0fR1AZ45XZaUHV2SK_XDCWl0sExU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
